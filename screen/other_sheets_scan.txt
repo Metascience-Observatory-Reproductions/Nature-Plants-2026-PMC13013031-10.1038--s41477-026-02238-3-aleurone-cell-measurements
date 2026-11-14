@@ -1,0 +1,15 @@
+222 numeric runs of length >= 16 in 12 sheets; windows of 16 values with correlation > 0.99 to seed-42 draws, per sheet:
+  Fig. 1: 16
+  Fig. 2: 0
+  Fig. 3: 0
+  Fig. 4: 0
+  Fig. 5: 0
+  Fig. 6: 0
+  Fig. 7: 0
+  Extended Data Fig. 2: 0
+  Extended Data Fig. 4: 0
+  Extended Data Fig. 6: 0
+  Extended Data Fig. 7: 0
+  Extended Data Fig. 9: 0
+
+Fig. 1: columns with hits: ['S', 'X']
