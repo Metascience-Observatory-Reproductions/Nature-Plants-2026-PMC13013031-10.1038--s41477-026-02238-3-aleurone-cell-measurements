@@ -184,3 +184,7 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This research was supported by the Bio-breeding Laboratory of Anhui Province (2025SWYZ0200 to Z.Z.), the Outstanding Young Scientist Fund of Anhui Province (2408085J019 to Z.Z.), the National Natural Science Foundation of China (31671703 and 32072010 to Z.Z.) and the Fundamental Research Funds for the Central Universities (WK9100000076 to J.S.)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
