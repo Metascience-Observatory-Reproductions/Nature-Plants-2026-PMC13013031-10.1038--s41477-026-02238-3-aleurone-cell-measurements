@@ -1,1 +1,0 @@
-note: paired (x, y) matching for raster scatters runs with --gpu (or add it on the CPU with --matchers ordered,sorted,trend,paired)
