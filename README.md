@@ -11,6 +11,10 @@
 
 Jian Shi, Zhiqiang Li, Zeyu Wang, Shuxing Pan, Xu Wu, Xi Wang, Yafeng Ye, Zhuoping Xu, Junjun He, Zhiyong Zhang. "ZmMYB127 controls maize endosperm filling via dual-transcriptional regulation to improve grain yield and quality". *Nature Plants* 12(3): 617–634 (2026). DOI: [10.1038/s41477-026-02238-3](https://doi.org/10.1038/s41477-026-02238-3). Europe PMC: [PMC13013031](https://europepmc.org/article/PMC/PMC13013031).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Source Data workbook `41477_2026_2238_MOESM8_ESM.xlsx`, sheet "Fig. 1", two tables of 50 rows × 3 genotypes (WT, Zmmyb127-1, Zmmyb127-2) × 5 columns: Area (μm2), Bounding Rectangle Width (μm), Bounding Rectangle Height (μm), Bounding Rectangle Area (μm2), Rectangularity. Table "Fig. 1d" is the 10-DAP stage (rows 5–54), "Fig. 1e" the 16-DAP stage (rows 61–110). They are transcribed in full in `Nature-Plants-2026-PMC13013031-10.1038--s41477-026-02238-3-aleurone-cell-measurements.csv` (300 rows) and the four printed p values in `p_values.csv`.
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This research was supported by the Bio-breeding Laboratory of Anhui Province (2025SWYZ0200 to Z.Z.), the Outstanding Young Scientist Fund of Anhui Province (2408085J019 to Z.Z.), the National Natural Science Foundation of China (31671703 and 32072010 to Z.Z.) and the Fundamental Research Funds for the Central Universities (WK9100000076 to J.S.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
